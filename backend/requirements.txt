@@ -1,0 +1,6 @@
+websockets==14.2
+asyncio==3.4.3
+google-genai==0.5.0
+llama-index==0.12.11
+llama-index-llms-gemini==0.4.3
+llama-index-embeddings-gemini==0.3.1

@@ -1,0 +1,198 @@
+:root {
+  --container-bg: rgb(224, 224, 224);
+}
+
+body {
+  font-family: "Roboto";
+  text-align: center;
+}
+h1 {
+  margin-bottom: 0;
+}
+
+#video-preview {
+  height: 200px;
+  width: 250px;
+  border-radius: 30px;
+  background-color: var(--container-bg);
+  padding: 50px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+#model-input {
+  display: inline-block;
+}
+
+.icon-text {
+  vertical-align: super;
+}
+
+.state {
+  border-radius: 50px;
+  padding: 10px;
+  text-align: center;
+  background-color: rgb(203, 203, 203);
+}
+
+#disconnected {
+  background-color: #ffebee; /* Light red background */
+  color: #b71c1c; /* Dark red text */
+}
+
+#disconnected .material-symbols-outlined {
+  color: #b71c1c;
+}
+
+#connecting {
+  background-color: #fffde7; /* Light yellow background */
+  color: #f57f17; /* Dark yellow text */
+  animation: throb 1s infinite ease-in-out;
+}
+
+#connecting .material-symbols-outlined {
+  color: #f57f17;
+}
+
+#connected {
+  background-color: #e8f5e9; /* Light green background */
+  color: #2e7d32; /* Dark green text */
+}
+
+#connected .material-symbols-outlined {
+  color: #2e7d32;
+}
+
+#speaking {
+  background-color: #e3f2fd; /* Light blue background */
+  color: #1565c0; /* Dark blue text */
+  animation: throb 1s infinite ease-in-out;
+}
+
+#speaking .material-symbols-outlined {
+  color: #1565c0;
+}
+
+@keyframes throb {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}
+
+.spread {
+  display: flex;
+  justify-content: space-around;
+}
+
+#model-config-container {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column; /* Stack elements vertically on mobile */
+}
+
+#user-input-container {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column; /* Stack elements vertically on mobile */
+}
+
+/* PDF Upload Styles */
+#pdf-upload-container {
+  background-color: var(--container-bg);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.pdf-upload-area {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.pdf-status {
+  font-size: 14px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.pdf-status.uploading {
+  background-color: #fffde7;
+  color: #f57f17;
+}
+
+.pdf-status.success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.pdf-status.error {
+  background-color: #ffebee;
+  color: #b71c1c;
+}
+
+#pdf-preview-container {
+  margin-top: 20px;
+  width: 100%;
+  height: 400px;
+}
+
+#pdfPreview {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+#text-chat {
+  max-height: 400px;
+  overflow-y: auto;
+  text-align: left;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+#text-chat p {
+  margin: 5px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background-color: white;
+  word-wrap: break-word;
+}
+
+@media (min-width: 768px) {
+  /* Adjust breakpoint as needed */
+  #model-config-container {
+    flex-direction: row; /* Revert to horizontal layout on larger screens */
+  }
+
+  #user-input-container {
+    flex-direction: row; /* Revert to horizontal layout on larger screens */
+  }
+
+  body {
+    text-align: left;
+  }
+}
+
+#video {
+  width: 100%;
+  height: 100%;
+}
+
+#canvas {
+  display: none;
+}
